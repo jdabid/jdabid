@@ -11,6 +11,19 @@ Currently seeking **QA Automation / SDET**, **Junior Render Wrangler / Render TD
 
 ---
 
+## Open Source Highlights
+
+Merged fixes, test-architecture improvements, and active pull requests in production repositories.
+
+| Project | What happened | Status |
+|---|---|---|
+| **[langgenius/dify](https://github.com/langgenius/dify)** *(+100k ⭐)* | Replaced fragile mock sessions with real `unbound_session` & `ApiToolProvider` in Knowledge Base ([#45173](https://github.com/langgenius/dify/pull/45173)) and Tools ([#45187](https://github.com/langgenius/dify/pull/45187)). Isolated `sqlite_session_factory` and removed `MagicMock` in Agent snapshot tests ([#46399](https://github.com/langgenius/dify/pull/46399)). | **2 Merged · 1 Ready for Merge** |
+| **[fintoc-com/fintoc-python](https://github.com/fintoc-com/fintoc-python)** *(YC W21 Fintech)* | Fixed pagination query-param reset bug ([#143](https://github.com/fintoc-com/fintoc-python/pull/143)), hardened non-JSON HTTP error handling ([#147](https://github.com/fintoc-com/fintoc-python/pull/147)), fixed CI cache step IDs ([#146](https://github.com/fintoc-com/fintoc-python/pull/146)), and added configurable HTTP retries with exponential backoff + 22 pytest tests ([#150](https://github.com/fintoc-com/fintoc-python/pull/150)). | **4 Approved (`LGTM`)** |
+| **[memtomem/memtomem](https://github.com/memtomem/memtomem)** | Added parametrized pytest boundary suites for Markdown heading parsing ([#2910](https://github.com/memtomem/memtomem/pull/2910)) and sentence extraction in the consolidation engine ([#2927](https://github.com/memtomem/memtomem/pull/2927)). | **2 Merged** |
+| **[TanbirRamim/open-source-radar](https://github.com/TanbirRamim/open-source-radar)** | Fixed keyboard focus accessibility (`a11y`, [#327](https://github.com/TanbirRamim/open-source-radar/pull/327)) and added `i18n` unit tests for translated chapters ([#329](https://github.com/TanbirRamim/open-source-radar/pull/329)). | **2 Merged** |
+
+---
+
 ## Technical Competencies
 
 | Category | Technologies & Tools |
@@ -51,6 +64,7 @@ Currently seeking **QA Automation / SDET**, **Junior Render Wrangler / Render TD
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-devops/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dabid.banegas@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jdabid)
+[![YouTube](https://img.shields.io/badge/YouTube_%40capyzendev-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@capyzendev)
 
 <p align="center">
   <i>Open to remote opportunities worldwide & international relocation</i>
